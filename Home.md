@@ -1,7 +1,7 @@
-<p> Bienvenue sur notre wiki ! <br>
-Ici vous trouverez toute la documentation sur notre code. </p>
+Bienvenue sur notre wiki !  
+Ici vous trouverez toute la documentation sur notre code.
 
-<p> Vous trouverez une doc par fichier : 
-<ul>
-<li> <a href = "https://github.com/Osakah-py/jeu_echecs/wiki/Interface.c"> Interface</a> </li>
-</ul>
+Vous trouverez une doc par fichier :
+1. [Interface](https://github.com/Osakah-py/jeu_echecs/wiki/Interface.c)
+2. [Movements](https://github.com/Osakah-py/jeu_echecs/wiki/Movements.c)
+2. [Main](https://github.com/Osakah-py/jeu_echecs/wiki/Main.c)
