@@ -1,4 +1,4 @@
-doc de interface
+Dans le fichier interface on retrouve toutes les fonctions relatives à l'affichage.
 
 # Fonction détection
 ```c
