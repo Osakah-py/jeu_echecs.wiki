@@ -1,2 +1,2 @@
-<p> Bienvenue sur notre wiki ! </p>
-<p> Ici vous trouverez toute la documentation sur notre code. </p>
+<p> Bienvenue sur notre wiki ! <br>
+Ici vous trouverez toute la documentation sur notre code. </p>
