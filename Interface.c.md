@@ -1,5 +1,27 @@
 Dans le fichier interface on retrouve toutes les fonctions relatives à l'affichage.
 
+# Variables globales
+On retrouve deux tables globales dans ce fichier, une de `char `et une autre de `wchar_t, toutes les deux de taille 13, corespondant aux 12 pièces d'échecs et de la case vide. Elles sont déclarés de la manière suivante : 
+```c
+const char lettre[13] = {'R', 'D', 'T', 'F', 'C', 'P', 'r', 'd', 't', 'f', 'c', 'p', '0'};
+const wchar_t unicode[13] = {0x2654, 0x2655, 0x2656, 0x2657, 0x2658, 0x2659, 0x265A, 0x265B, 0x265C, 0x265D, 0x265E, 0x265F, 0x0020};
+```
+##### La table lettre
+Chaque `char` de la table corespond à une **pièce** et sa **couleur** tel que que : 
+* R = roi
+* D = Dame 
+* T = Tour
+* F = Fou
+* C = Cavalier
+* P = Pion
+* 0 = case vide
+
+Les lettres en majuscules corespondent aux pièces blanches tandis que celle en miniscules, corespondent aux noires. C'est la manière dont les pièces seront déclarées dans notre échéquier.
+##### La table unicode
+Elle donne le code unicode de chaque pièce dans le même ordre que les pièces sont déclarées dans la table lettre. 
+
+Le rôle de ces deux tables sera de faire le lien entre les pièces stockés dans l'échéquier (qui sont des `char`) et leur code unicode afin de pouvoir les afficher. (_Ces deux tables jouent le rôle d'un dictionnaire_)
+# Fonctions
 ## Fonction détection
 ### Rôle
 Cette fonction permet de vérifier si l'utilisateur à le droit de déplacer une pièce. 
