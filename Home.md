@@ -21,7 +21,7 @@ Pour l'afficher on peut utiliser wprintf de la manière suivante :
 wprintf(L"%lc \n", cavalier);
 ```
 Pour les caractères unicode on utilise donc `%lc` plutôt que le`%c` des caractères classiques.
-## Fichiers
+## Fichiers 📁 
 Vous trouverez une doc par fichier :
 1. [Interface](https://github.com/Osakah-py/jeu_echecs/wiki/Interface.c)
 2. [Movements](https://github.com/Osakah-py/jeu_echecs/wiki/Movements.c)
