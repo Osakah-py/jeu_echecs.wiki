@@ -1,7 +1,7 @@
 Dans le fichier interface on retrouve toutes les fonctions relatives à l'affichage.
 
-# Fonction détection
-## Rôle
+## Fonction détection
+### Rôle
 Cette fonction permet de vérifier si l'utilisateur à le droit de déplacer une pièce. 
 Pour cela la fonction prend en entrée deux `int` corespondant à la position x y qu'à entrée l'utilisateur. Ainsi que un autre `int ` corespondant à la couleur de l'utilisateur (`1` pour blanc `0` pour noir). La fonction prend également en argument l'échéquier. 
 ```c
@@ -11,23 +11,30 @@ La fonction retourne un entier, `-1` si l'utilisateur ne peux pas déplacer la p
 ```c
 const wchar_t pieces [6][9] = {L"roi", L"dame", L"tour", L"fou", L"cavalier", L"pion"};
 ```
-## Utilisation 
+### Utilisation 
 Cette fonction est utilisée dans la fonction `input_a_deplacer` dans le fichier Inputs.c.
+
+### Fonctionnement  
+Dans un premier temps on vérifie si l'élément situé a la position `x` `y` entrée est bien une pièce. Si ce n'est pas le cas on retourne `-1`.
 ```c
-int detection (int y, int x, int color, char chessboard[][8]){
- 
-    // Verifions si il s'agit bien d'une pièce
     if (chessboard[y][x] == '0'){
         return -1;
     }
-    // Veérifion que la couleur de la pièce corespond à celle du joueur
+```
+Maintenant qu'on sait qu'il s'agit bien d'une pièce on vérifie si elle est de la même couleur. On utilise la fonction `isupper()` des librairies standards C pour identifier la couleur de la pièce (rappel : _une lettre en majuscule corespond à une pièce blanche, une pièce en miniscule à une pièce noire_). 
+On vérifie donc si la couleur de la pièce corespond à celle du joeur. `isupper(chessboard[y][x]) && color == 1` pour les blancs et `!isupper(chessboard[y][x]) && color == 0` pour les noirs. On retourne alors l'indice dans le tableau `pieces` du fichier input. 
+```c
     if ( isupper(chessboard[y][x]) && color == 1){
         return indice(chessboard[y][x]);
     } 
     else if (!isupper(chessboard[y][x]) && color == 0){
-        return indice(chessboard[y][x]) - 6; // (déphasage de 6 pièces)
+        return indice(chessboard[y][x]) - 6; 
     }
-    wprintf(L"noon : %d %d \n",y ,x);
+```
+Vous noterez le `-6` dans le return des pièces noires, en effet la fonction indice retourne la position dans la table lettres. Or le nom des pièces (roi, dame ...) est le même que ce soit une pièce noire ou blanche. Dans la table lettres la première pièce noire se trouve 6 élément après la premiere blanche. On retourne alors le même indice que si c'était une pièce blanche avec ce `-6`.
+
+Si la pièce n'est pas de la même couleur que le joueur on retourne `-1` également.
+```c   
     return -1;
 }
 ```
