@@ -1,5 +1,14 @@
 Dans le fichier interface on retrouve toutes les fonctions relatives à l'affichage.
 
+# Préliminaires 
+vous noterez que dans le fichier header (interface.h) on définie trois directives préprocesseur : 
+```c
+// LES COULEURS ---------------------------------------------------------------
+# define _RED_() "\x1b[31m"
+# define _BLUE_() "\x1b[34m"
+# define _DEFAULT_() "\x1b[39m"
+```
+Elle permettent de passer le texte, respectivement en rouge, bleu et en la couleur par défaut de l'utilisateur. A chaque endroit ou le compiler va par exemple lire `_RED_()` il va le remplacer par `"\x1b[31m"` qui corespond au code ANSI pour passer le texte en rouge. Pour plus d'infos sur le code ANSI [cliquer ici](http://en.wikipedia.org/wiki/ANSI_escape_code#Colors).
 # Variables globales
 On retrouve trois tables globales dans ce fichier, interessons nous aux deux premières. 
 ### Tables pour la traduction unicodes
