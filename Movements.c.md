@@ -1,5 +1,5 @@
 ## Quelques notions à savoir 
-###définition d'une pièce d'échec
+### définition d'une pièce d'échec
 une pièce est définie par sa signature (ex: un pion noir a une signature "p", au contraire un pion blanc aura "P").
 On associe sa signature :
 - dans un struct avec les coordonnées de la pièce
