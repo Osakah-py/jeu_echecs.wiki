@@ -23,6 +23,7 @@ Paramètres :
 - `const int destination` : la position de la case que la pièce doit aller
 - `const char signature` : le type de la pièce (cf doc sur les conventions du projet)
 - `const char tableau[8][8]` : l'échiquier
+
 Sortie : 
 - 0 si le mouvement n'est pas valide
 - 1 s'il l'est
