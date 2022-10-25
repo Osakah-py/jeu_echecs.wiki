@@ -19,7 +19,7 @@ const wchar_t unicode[13] = {0x2654, 0x2655, 0x2656, 0x2657, 0x2658, 0x2659, 0x2
 ```
 ##### La table lettre
 Chaque `char` de la table corespond à une **pièce** et sa **couleur** tel que que : 
-* R = roi
+* R = Roi
 * D = Dame 
 * T = Tour
 * F = Fou
@@ -27,7 +27,7 @@ Chaque `char` de la table corespond à une **pièce** et sa **couleur** tel que 
 * P = Pion
 * 0 = case vide
 
-Les lettres en majuscules corespondent aux pièces blanches tandis que celle en miniscules, corespondent aux noires. C'est la manière dont les pièces seront déclarées dans notre échéquier.
+Les lettres en majuscules corespondent aux pièces blanches tandis que celles en miniscules, corespondent aux noires. C'est la manière dont les pièces seront déclarées dans notre échéquier.
 ##### La table unicode
 Elle donne le code unicode de chaque pièce dans le même ordre que les pièces sont déclarées dans la table lettre. 
 
