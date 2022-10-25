@@ -29,7 +29,7 @@ Cette table contient des tables de char représentanrt des mots tel que :
 ```c
 const wchar_t pieces [6][9] = {L"roi", L"dame", L"tour", L"fou", L"cavalier", L"pion"};
 ```
-Elle permet tout simplement de récupérer le nom complet d'un piece. Ici il n'y a pas de distinction noir / blanc puisque les pièces ont le même nom. Cette table est utilisé dans la 
+Elle permet tout simplement de récupérer le nom complet d'un piece. Ici il n'y a pas de distinction noir / blanc puisque les pièces ont le même nom. Cette table est utilisé dans la fonction [detection](https://github.com/Osakah-py/jeu_echecs/wiki/Interface.c#fonction-d%C3%A9tection).
 
 # Fonctions
 ## Fonction détection
