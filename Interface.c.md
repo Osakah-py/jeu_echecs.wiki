@@ -56,27 +56,28 @@ Cette fonction est utilisée dans la fonction `main` dans le fichier Main.c.
 ### Fonctionnement  
 Dans un premier temps on vérifie si l'élément situé a la position `x` `y` entrée est bien une pièce. Si ce n'est pas le cas on ne lit pas les autres conditions et on retourne `0` ainsi qu'un texte pour signaler à l'utilisateur qu'il s'est trompé.
 ```c
-    if (chessboard[y][x] != '0') {
-         // Coditions si il s'agit bien d'une pièce
-      }
+if (chessboard[y][x] != '0') {
+      // Coditions si il s'agit bien d'une pièce
+}
 wprintf(_RED_() L"Aucune pièce à vous en %c%d \nRéessayez : \n" _DEFAULT_(), x + 65, y + 1);
 return 0;
-}
 ```
 Maintenant qu'on sait qu'il s'agit bien d'une pièce on vérifie si elle est de la même couleur. On utilise la fonction `isupper()` des librairies standards C pour identifier la couleur de la pièce (rappel : _une lettre en majuscule corespond à une pièce blanche, une pièce en miniscule à une pièce noire_). 
-On vérifie donc si la couleur de la pièce corespond à celle du joeur. `isupper(chessboard[y][x]) && color == 1` pour les blancs et `!isupper(chessboard[y][x]) && color == 0` pour les noirs. On retourne alors l'indice dans le tableau `pieces` du fichier input. 
+On vérifie donc si la couleur de la pièce corespond à celle du joueur. `isupper(chessboard[y][x]) && color == 1` pour les blancs et `!isupper(chessboard[y][x]) && color == 0` pour les noirs. On retourne `1` et on demande alors à l'utilisateur ou il veut déplacer sa pièce pour les étapes d'après. Pour cela on affiche le nom de la pièce à l'aide de notre table globale [pieces](https://github.com/Osakah-py/jeu_echecs/wiki/Interface.c#la-table-pieces).
 ```c
     if ( isupper(chessboard[y][x]) && color == 1){
-        return indice(chessboard[y][x]);
+            wprintf(L"Où voulez vous déplacer votre %s ? \n", pieces[indice(chessboard[y][x])]);
+            return 1;
     } 
     else if (!isupper(chessboard[y][x]) && color == 0){
-        return indice(chessboard[y][x]) - 6; 
+            wprintf(L"Où voulez vous déplacer votre %s ? \n", pieces[indice(chessboard[y][x]) - 6]);
+            return 1; 
     }
 ```
 Vous noterez le `-6` dans le return des pièces noires, en effet la fonction indice retourne la position dans la table lettres. Or le nom des pièces (roi, dame ...) est le même que ce soit une pièce noire ou blanche. Dans la table lettres la première pièce noire se trouve 6 élément après la premiere blanche. On retourne alors le même indice que si c'était une pièce blanche avec ce `-6`.
 
-Si la pièce n'est pas de la même couleur que le joueur on retourne `-1` également.
-```c   
-    return -1;
-}
+Si la pièce n'est pas de la même couleur que le joueur on lit également la fin de la fonction en retournant `0`.
+```c
+wprintf(_RED_() L"Aucune pièce à vous en %c%d \nRéessayez : \n" _DEFAULT_(), x + 65, y + 1);
+return 0;
 ```
