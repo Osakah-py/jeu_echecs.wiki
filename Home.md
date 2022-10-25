@@ -9,7 +9,7 @@ Vous noterez que tout le long de notre programme l'intégrlité des affichage da
 ```c
 wprintf(L"\x2658 \n");
 ```
-ici le cavalier corespond au `\x2658`. Le `L` placé devant les guillements est très important, il permet au compileur de bien prendre en compte les caractère commencant par `\x`. Les chiffres placé après corespondent à l'encodage du caractère sur 16 bits sans le 0. (L'encodage complet du cavalier est `0x2658`).
+ici le cavalier corespond au `\x2658`. Le `L` placé devant les guillements est très important, il permet au compileur de bien prendre en compte les caractère commencant par `\x`. Les chiffres placés après corespondent à l'encodage du caractère sur 16 bits sans le 0. (L'encodage complet du cavalier est `0x2658`).
 
 on peut également le stocker dans un variable sous la forme :
 ```c
