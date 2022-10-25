@@ -31,6 +31,7 @@ Sortie :
 ### `int get_piece_key(const char signature)`
 Paramètres : 
 - `const char signature` : le type de la pièce (cf doc sur les conventions du projet) 
+
 Sortie : 
 - un entier qui sera l'indice du tableau global mouvement_value (le mouvement d'une pièce)
 
@@ -39,6 +40,7 @@ Paramètres :
 - `const int position` : la position de la piece à mouvoir sur l'échiquier ( = x + y * 8) 
 - `const int destination` : la position de la case que la pièce doit aller
 - `const int movement[3]` : son movement ajusté + sa répétition
+
 Sortie : 
 - un entier qui sera la position final de la pièce
 NB : déplace la pièce jusqu'à dépasser sa destination ou sortir de l'échiquier (en prenant en compte la répétition du mouvement)
@@ -48,6 +50,7 @@ Paramètres :
 - `const int position` : la position de la piece à mouvoir sur l'échiquier ( = x + y * 8) 
 - `const int destination` : la position de la case que la pièce doit aller
 - `const int movement[4]` : son movement brute + sa répétition + sons sens
+
 Sortie : 
 - un entier qui sera la position finale de la pièce
 NB : ajuste le mouvement brut pour être cohérent dans le déplacement de la pièce (si elle peut changer de sens) 
@@ -58,6 +61,7 @@ Paramètres :
 - `const int destination` : la position de la case que la pièce doit aller
 - `const int mouvement[4]` : son mouvement brute + sa répétition + son sens
 - `const char signature` : le type de la pièce (cf doc sur les conventions du projet)
+
 Sortie : 
 - un entier qui sera la position finale de la pièce
 NB : modifie le mouvement brut selon des cas spécifiques
@@ -67,6 +71,7 @@ Paramètres :
 - `const int position` : la position de la pièce à mouvoir sur l'échiquier ( = x + y * 8)
 - `const int destination` : la position de la case que la pièce doit aller
 - `const char signature` : le type de la pièce (cf doc sur les conventions du projet)
+
 Sortie : 
 - 1 si le pion a une chance de manger en diagonale
 - 0 si c'est ne pas le cas
@@ -77,6 +82,7 @@ Paramètres :
 - `const int destination` : la position de la case que la pièce doit aller
 - `const char signature` : le type de la pièce (cf doc sur les conventions du projet)
 - `const char target` : le type de la case (la destination)
+
 Sortie : 
 - -1 si le pion n'a aucun mouvement spéciaux réalisable
 - destination si on en a trouvé
