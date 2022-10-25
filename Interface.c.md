@@ -1,7 +1,9 @@
 Dans le fichier interface on retrouve toutes les fonctions relatives à l'affichage.
 
 # Variables globales
-On retrouve deux tables globales dans ce fichier, une de `char `et une autre de `wchar_t, toutes les deux de taille 13, corespondant aux 12 pièces d'échecs et de la case vide. Elles sont déclarés de la manière suivante : 
+On retrouve trois tables globales dans ce fichier, interessons nous aux deux premières. 
+### Tables pour la traduction unicodes
+Nous en avons une de `char `et une autre de `wchar_t, toutes les deux de taille 13, corespondant aux 12 pièces d'échecs et de la case vide. Elles sont déclarés de la manière suivante : 
 ```c
 const char lettre[13] = {'R', 'D', 'T', 'F', 'C', 'P', 'r', 'd', 't', 'f', 'c', 'p', '0'};
 const wchar_t unicode[13] = {0x2654, 0x2655, 0x2656, 0x2657, 0x2658, 0x2659, 0x265A, 0x265B, 0x265C, 0x265D, 0x265E, 0x265F, 0x0020};
@@ -21,6 +23,14 @@ Les lettres en majuscules corespondent aux pièces blanches tandis que celle en 
 Elle donne le code unicode de chaque pièce dans le même ordre que les pièces sont déclarées dans la table lettre. 
 
 Le rôle de ces deux tables sera de faire le lien entre les pièces stockés dans l'échéquier (qui sont des `char`) et leur code unicode afin de pouvoir les afficher. (_Ces deux tables jouent le rôle d'un dictionnaire_)
+
+### La table pieces
+Cette table contient des tables de char représentanrt des mots tel que : 
+```c
+const wchar_t pieces [6][9] = {L"roi", L"dame", L"tour", L"fou", L"cavalier", L"pion"};
+```
+Elle permet tout simplement de récupérer le nom complet d'un piece. Ici il n'y a pas de distinction noir / blanc puisque les pièces ont le même nom. Cette table est utilisé dans la 
+
 # Fonctions
 ## Fonction détection
 ### Rôle
