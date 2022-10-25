@@ -34,24 +34,25 @@ Elle permet tout simplement de récupérer le nom complet d'un piece. Ici il n'y
 # Fonctions
 ## Fonction détection
 ### Rôle
-Cette fonction permet de vérifier si l'utilisateur à le droit de déplacer une pièce. 
+Cette fonction permet de vérifier si l'utilisateur à le droit de déplacer une pièce. Elle affiche à l'utilisateur s'il s'es trompé ou non.
 Pour cela la fonction prend en entrée deux `int` corespondant à la position x y qu'à entrée l'utilisateur. Ainsi que un autre `int ` corespondant à la couleur de l'utilisateur (`1` pour blanc `0` pour noir). La fonction prend également en argument l'échéquier. 
 ```c
 int detection (int y, int x, int color, char chessboard[][8]){
 ```
-La fonction retourne un entier, `-1` si l'utilisateur ne peux pas déplacer la pièce, sinon elle renvoie l'indice de la pièce que le joueur veut déplacer dans le tableau statique de Inputs.c corespondant aux noms complets des pièces : 
-```c
-const wchar_t pieces [6][9] = {L"roi", L"dame", L"tour", L"fou", L"cavalier", L"pion"};
-```
+La fonction retourne un entier, `0` si l'utilisateur ne peux pas déplacer la pièce, sinon 1. 
+
 ### Utilisation 
-Cette fonction est utilisée dans la fonction `input_a_deplacer` dans le fichier Inputs.c.
+Cette fonction est utilisée dans la fonction `main` dans le fichier Main.c.
 
 ### Fonctionnement  
-Dans un premier temps on vérifie si l'élément situé a la position `x` `y` entrée est bien une pièce. Si ce n'est pas le cas on retourne `-1`.
+Dans un premier temps on vérifie si l'élément situé a la position `x` `y` entrée est bien une pièce. Si ce n'est pas le cas on ne lit pas les autres conditions et on retourne `0` ainsi qu'un texte pour signaler à l'utilisateur qu'il s'est trompé.
 ```c
-    if (chessboard[y][x] == '0'){
-        return -1;
-    }
+    if (chessboard[y][x] != '0') {
+         // Coditions si il s'agit bien d'une pièce
+      }
+wprintf(_RED_() L"Aucune pièce à vous en %c%d \nRéessayez : \n" _DEFAULT_(), x + 65, y + 1);
+return 0;
+}
 ```
 Maintenant qu'on sait qu'il s'agit bien d'une pièce on vérifie si elle est de la même couleur. On utilise la fonction `isupper()` des librairies standards C pour identifier la couleur de la pièce (rappel : _une lettre en majuscule corespond à une pièce blanche, une pièce en miniscule à une pièce noire_). 
 On vérifie donc si la couleur de la pièce corespond à celle du joeur. `isupper(chessboard[y][x]) && color == 1` pour les blancs et `!isupper(chessboard[y][x]) && color == 0` pour les noirs. On retourne alors l'indice dans le tableau `pieces` du fichier input. 
