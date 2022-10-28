@@ -1,15 +1,15 @@
 ## Bienvenue sur notre wiki !  
 Ici vous trouverez toutes les information pour l'installation, l'utilisation et la documentation de notre code !
 ##### Tables des matières 
-- [Installation 📦](#installation---)
-    + [Linux 🐧](#linux---)
-    + [Windows 🪟](#windows---)
+- [Installation 📦](#installation)
+    + [Linux 🐧](#linux)
+    + [Windows 🪟](#windows)
       - [Méthode classique](#m-thode-classique)
       - [Méthode VisualStudio](#m-thode-visualstudio)
 - [Comment utiliser le programme ?](#comment-utiliser-le-programme--)
 - [Documentation du code](#documentation-du-code)
-  * [Préliminaires 🔰](#pr-liminaires---)
-  * [Fichiers 📁](#fichiers---)
+  * [Préliminaires 🔰](#pr-liminaires)
+  * [Fichiers 📁](#fichiers)
 
 <small><i>Table of contents generated with markdown-toc</i></small>
 
