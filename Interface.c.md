@@ -70,7 +70,7 @@ la fonction affichage ligne permet d'afficher une ligne de l'échiquier. Elle pr
 ```c
 void affichage_ligne(char chessboard[][8], int highlight, int ligne);
 ```
-Par exemple en début de partie, afficher ligne retournera pour la ligne 1 de l'échiquier (int ligne = 0) :
+Par exemple en début de partie, afficher ligne retournera pour la ligne 1 de l'échiquier (int ligne = 0) :  
 1 ║ ♖  │ ♘  │ ♗  │ ♕  │ ♔  │ ♗  │ ♘  │ ♖  ║
 ### Utilisation
 Cette fonction est utilisée dans la fonction affichage.
