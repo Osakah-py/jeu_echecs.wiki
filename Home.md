@@ -1,5 +1,5 @@
 ## Bienvenue sur notre wiki !  
-Ici vous trouverez toute la documentation sur notre code.
+Ici vous trouverez toutes les information pour l'installation, l'utilisation et la documentation de notre code !
 
 ## Installation 📦 
 Pour commencer, télécharger le fichier zip : lien soon...
