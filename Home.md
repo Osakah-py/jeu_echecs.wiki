@@ -6,9 +6,9 @@ Pour commencer, télécharger le fichier zip : lien soon...
 Décompressez le fichier zip à l'endroit que vous desirez.
 Ensuite suivez les instructions pour votre plateforme : 
 (pas de version officiel pour macOS)
-### Linux
+### Linux 🐧
 Ouvrir le dossier ou vous avez décompréssé l'archive .zip. Une fois que vous y êtes tapez `make` pour compiler (NB : Il faut que vous ayez installé gcc sur votre machine). Une fois cela fait vous pouvez lancer une partie en tapant `.\chess`.
-### Windows
+### Windows 🪟 
 Ouvrez un terminal à l'aide de Visual Studio Code.
 Une fois que c'est fait, ouvrez le dossier ou vous avez décompréssé l'archive .zip. Tapez `.\makewin`.
 Les fichiers vont se compiler dans un echecs.exe puis executer ce fichier. Pour lancer de nouveau une partie tapez ``\echecs`
