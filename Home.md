@@ -1,7 +1,19 @@
 ## Bienvenue sur notre wiki !  
 Ici vous trouverez toutes les information pour l'installation, l'utilisation et la documentation de notre code !
+##### Tables des matières 
+- [Installation 📦](#installation---)
+    + [Linux 🐧](#linux---)
+    + [Windows 🪟](#windows---)
+      - [Méthode classique](#m-thode-classique)
+      - [Méthode VisualStudio](#m-thode-visualstudio)
+- [Comment utiliser le programme ?](#comment-utiliser-le-programme--)
+- [Documentation du code](#documentation-du-code)
+  * [Préliminaires 🔰](#pr-liminaires---)
+  * [Fichiers 📁](#fichiers---)
 
-## Installation 📦 
+<small><i>Table of contents generated with markdown-toc</i></small>
+
+# Installation 📦 
 Pour commencer, télécharger le fichier zip : lien soon...
 Décompressez le fichier zip à l'endroit que vous desirez.
 Ensuite suivez les instructions pour votre plateforme : 
@@ -24,6 +36,9 @@ Ouvrez un terminal à l'aide de Visual Studio Code.
 Une fois que c'est fait, ouvrez le dossier ou vous avez décompréssé l'archive .zip. Tapez `.\makewin`.
 Les fichiers vont se compiler dans un echecs.exe puis executer ce fichier. Pour lancer de nouveau une partie tapez `\echecs`
 
+# Comment utiliser le programme ?
+
+# Documentation du code 
 ## Préliminaires 🔰 
 Vous noterez que tout le long de notre programme l'intégrlité des affichage dans la console seront de type `wprintf`. Nous utilisons ce format car nous n'affichons pas des caractères classiques (de type `char`) mais des `wchar_t`. Ce format permet de coder les caractères sur 16 bits et ainsi afficher des caractères spéciaux tels que les pièces d'échecs &#9812;&#9818; On appelle les caractères par leur point de code. Par exemple pour affciher un cavalier &#9822; dans le terminal on tape : 
 ```c
