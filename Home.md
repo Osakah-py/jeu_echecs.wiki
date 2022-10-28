@@ -29,7 +29,9 @@ Fermez le terminal puis relancez le pouyr que les changements soient prit en com
 Maintenant allez dans le dossier ou vous avez décompressé le .zip. Tapez `.\makewin`. Cela devrait compiler + éxécuter le nouveau fichié créé echecs.exe. vous risquez cependant de tomber sur quelque chose de similaire :  
 <img src="https://i.ibb.co/pdgXMS0/Capture.png" alt="bug dos" height = 250 border="0">  
 
-Cela est due à la police. Pour afficher les pièce faites clique droit sur le haut de la fenètre ("la partie blanche") puis propriétés. Allez alors dans l'onglet polices puis changé de police jusqu'à trouver une qui affiche les pièces. (normalement vous avez MS Ghotic, NSimSun qui fonctionnent). Vous pouvez également télécharger la police inclu dans notre .zip en tapant : `.\fonts\download.ps1` dans Powershell. Ensuite re-démarrez votre PC pour que le chagement soit prit en compte.  
+Cela est due à la police. Pour afficher les pièce faites clique droit sur le haut de la fenètre ("la partie blanche") puis propriétés. Allez alors dans l'onglet polices puis changé de police jusqu'à trouver une qui affiche les pièces. (normalement vous avez MS Ghotic, NSimSun qui fonctionnent). Vous pouvez également télécharger la police inclu dans notre .zip en tapant : `.\fonts\download.ps1` dans Powershell **en mode admin !!!**. Mode admin :  
+<img src="https://i.ibb.co/s6WZbhK/Capture-d-cran-43.png" height = 200 alt="powershell admin" border="0">  
+Ensuite re-démarrez votre PC pour que le chagement soit prit en compte.  
 
 #### Méthode VisualStudio
 Ouvrez un terminal à l'aide de Visual Studio Code.
