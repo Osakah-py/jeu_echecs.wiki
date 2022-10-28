@@ -1,7 +1,7 @@
 ## Bienvenue sur notre wiki !  
 Ici vous trouverez toutes les information pour l'installation, l'utilisation et la documentation de notre code !
 ##### Tables des matières 
-- [Installation 📦](#installation)
+- [Installation 📦](#installation-)
     + [Linux 🐧](#linux)
     + [Windows 🪟](#windows)
       - [Méthode classique](#m-thode-classique)
