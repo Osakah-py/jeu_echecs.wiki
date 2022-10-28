@@ -23,13 +23,13 @@ Ouvrir le dossier ou vous avez décompréssé l'archive .zip. Une fois que vous 
 ### Windows 🪟 
 Pour Windows il existe deux méthodes, une si vous avez Visual Studio code et une autre dans le cmd classique. (Méthode VisualStudio donne un affichage + agréable).
 #### Méthode classique
-Ouvrez une console (tapez cmd dans votre barre de recherche d'applications). Tapez la ligne de commande suivante pour que DOS reconnaisse les commandes ANSI (pour les couleurs) :   
+Ouvrez une console (tapez cmd ou powershell dans votre barre de recherche d'applications (powershell en mode admin meilleur pour la suite)). Tapez la ligne de commande suivante pour que DOS reconnaisse les commandes ANSI (pour les couleurs) :   
 `REG ADD HKCU\CONSOLE /f /v VirtualTerminalLevel /t REG_DWORD /d 1`  
 Fermez le terminal puis relancez le pouyr que les changements soient prit en compte.  
 Maintenant allez dans le dossier ou vous avez décompressé le .zip. Tapez `.\makewin`. Cela devrait compiler + éxécuter le nouveau fichié créé echecs.exe. vous risquez cependant de tomber sur quelque chose de similaire :  
 <img src="https://i.ibb.co/pdgXMS0/Capture.png" alt="bug dos" height = 250 border="0">  
 
-Pour afficher les pièce faites clique droit sur le haut de la fenètre ("la partie blanche") puis propriétés. Allez alors dans l'onglet polices puis changé de police jusqu'à trouver une qui affiche les pièces. (normalement vous avez MS Ghotic, NSimSun qui fonctionnent).
+Cela est due à la police. Pour afficher les pièce faites clique droit sur le haut de la fenètre ("la partie blanche") puis propriétés. Allez alors dans l'onglet polices puis changé de police jusqu'à trouver une qui affiche les pièces. (normalement vous avez MS Ghotic, NSimSun qui fonctionnent). Vous pouvez également télécharger la police inclu dans notre .zip en tapant : `.\fonts\download.ps1` dans Powershell. Ensuite re-démarrez votre PC pour que le chagement soit prit en compte.  
 
 #### Méthode VisualStudio
 Ouvrez un terminal à l'aide de Visual Studio Code.
