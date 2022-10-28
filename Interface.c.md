@@ -43,6 +43,27 @@ const wchar_t nom_pieces [6][9] = {L"roi", L"dame", L"tour", L"fou", L"cavalier"
 Elle permet tout simplement de récupérer le nom complet d'un piece. Ici il n'y a pas de distinction noir / blanc puisque les pièces ont le même nom. Cette table est utilisé dans la fonction [detection](https://github.com/Osakah-py/jeu_echecs/wiki/Interface.c#fonction-d%C3%A9tection).
 
 # Fonctions
+## Fonctions annexes de l'affichage de l'échiqiuer (interface_)
+Cela comprend les 3 fonctions : nterface_topedge, interface_botedge, interface_interedge. Elles fonctionnent de manière très similaires. 
+### Rôle
+Elles ne prennent aucun paramètre en entrée et ne retourne rien.
+```c
+void interface_topedge();
+void interface_botedge();
+void interface_interedge();
+```
+Elle permettent d'afficher les lignes intermédiaires du tableau. interface_topedge permet par exemple d'afficher le haut du tableau : ╔════╤════╤════╤════╤════╤════╤════╤════╗  
+Pour cela les 3 fonction utlisent des print contenant les caractères spéciaux corespondant aux lignes. 
+### Utilisation
+Ces 3 fonctions sont utilisés dans la fonction affichage.
+## Fonction Indice 
+### Rôle
+Cette fonction prend en entrée un `char` corespondant à une pièce et retourne un `int` corespondant à l'indice de la lettre dans la table lettre.
+```c
+int indice (char let)
+```
+### Utilisation
+Elle est utilisée dans la fonction affichage_ligne et la fonction [detection](https://github.com/Osakah-py/jeu_echecs/wiki/Interface.c#fonction-d%C3%A9tection).
 ## Fonction détection
 ### Rôle
 Cette fonction permet de vérifier si l'utilisateur à le droit de déplacer une pièce. Elle affiche à l'utilisateur s'il s'es trompé ou non.
