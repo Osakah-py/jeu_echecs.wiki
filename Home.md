@@ -6,7 +6,7 @@ Ici vous trouverez toutes les information pour l'installation, l'utilisation et 
     + [Windows 🪟](#windows-)
       - [Méthode classique](#méthode-classique)
       - [Méthode VisualStudio](#méthode-visualstudio)
-- [Comment utiliser le programme ? 📘](#comment-utiliser-le-programme-)
+- [Comment utiliser le programme ? 📘](#comment-utiliser-le-programme--)
 - [Documentation du code](#documentation-du-code)
   * [Préliminaires 🔰](#préliminaires-)
   * [Fichiers 📁](#fichiers-)
