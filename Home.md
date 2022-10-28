@@ -2,8 +2,8 @@
 Ici vous trouverez toutes les information pour l'installation, l'utilisation et la documentation de notre code !
 ##### Tables des matières 
 - [Installation 📦](#installation-)
-    + [Linux 🐧](#linux)
-    + [Windows 🪟](#windows)
+    + [Linux 🐧](#linux-)
+    + [Windows 🪟](#windows-)
       - [Méthode classique](#m-thode-classique)
       - [Méthode VisualStudio](#m-thode-visualstudio)
 - [Comment utiliser le programme ?](#comment-utiliser-le-programme--)
