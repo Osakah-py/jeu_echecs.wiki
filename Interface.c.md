@@ -58,12 +58,22 @@ Pour cela les 3 fonction utlisent des print contenant les caractères spéciaux 
 Ces 3 fonctions sont utilisés dans la fonction affichage.
 ## Fonction Indice 
 ### Rôle
-Cette fonction prend en entrée un `char` corespondant à une pièce et retourne un `int` corespondant à l'indice de la lettre dans la table lettre.
+Cette fonction prend en entrée un `char` corespondant à une pièce et retourne un `int` corespondant à l'indice de la lettre dans la table lettre. (Joue le rôle d'intermédiaire entre les tables globales).
 ```c
-int indice (char let)
+int indice (char let);
 ```
 ### Utilisation
 Elle est utilisée dans la fonction affichage_ligne et la fonction [detection](https://github.com/Osakah-py/jeu_echecs/wiki/Interface.c#fonction-d%C3%A9tection).
+## Fonction affichage_ligne
+### Rôle
+la fonction affichage ligne permet d'afficher une ligne de l'échiquier. Elle prend en entrée une table de table de `char`corespondant à l'échiquier, un `int` highlight corespondant à la pièce à surligner (dernière pièce jouée sur l'échiquier) , ainsi qu'un `int` ligne corespondant à la ligne à afficher.
+```c
+void affichage_ligne(char chessboard[][8], int highlight, int ligne);
+```
+Par exemple en début de partie, afficher ligne retournera pour la ligne 1 de l'échiquier (int ligne = 0) :
+1 ║ ♖  │ ♘  │ ♗  │ ♕  │ ♔  │ ♗  │ ♘  │ ♖  ║
+### Utilisation
+Cette fonction est utilisée dans la fonction affichage.
 ## Fonction détection
 ### Rôle
 Cette fonction permet de vérifier si l'utilisateur à le droit de déplacer une pièce. Elle affiche à l'utilisateur s'il s'es trompé ou non.
