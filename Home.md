@@ -4,12 +4,12 @@ Ici vous trouverez toutes les information pour l'installation, l'utilisation et 
 - [Installation 📦](#installation-)
     + [Linux 🐧](#linux-)
     + [Windows 🪟](#windows-)
-      - [Méthode classique](#m-thode-classique)
-      - [Méthode VisualStudio](#m-thode-visualstudio)
-- [Comment utiliser le programme ?](#comment-utiliser-le-programme--)
+      - [Méthode classique](#méthode-classique)
+      - [Méthode VisualStudio](#méthode-visualstudio)
+- [Comment utiliser le programme ?](#comment-utiliser-le-programme-)
 - [Documentation du code](#documentation-du-code)
-  * [Préliminaires 🔰](#pr-liminaires)
-  * [Fichiers 📁](#fichiers)
+  * [Préliminaires 🔰](#préliminaires-)
+  * [Fichiers 📁](#fichiers-)
 
 <small><i>Table of contents generated with markdown-toc</i></small>
 
