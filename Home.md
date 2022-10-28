@@ -37,7 +37,9 @@ Une fois que c'est fait, ouvrez le dossier ou vous avez décompréssé l'archive
 Les fichiers vont se compiler dans un echecs.exe puis executer ce fichier. Pour lancer de nouveau une partie tapez `\echecs`
 
 # Comment utiliser le programme ?
-
+Lorsque vous lancez le programme celui-ci va d'abord vous demander votre préférence :  
+ `Voulez vous que l'échiquier se retourne entre chaque coup ? (O/N) :`
+Si vous répondez `O` 
 # Documentation du code 
 ## Préliminaires 🔰 
 Vous noterez que tout le long de notre programme l'intégrlité des affichage dans la console seront de type `wprintf`. Nous utilisons ce format car nous n'affichons pas des caractères classiques (de type `char`) mais des `wchar_t`. Ce format permet de coder les caractères sur 16 bits et ainsi afficher des caractères spéciaux tels que les pièces d'échecs &#9812;&#9818; On appelle les caractères par leur point de code. Par exemple pour affciher un cavalier &#9822; dans le terminal on tape : 
