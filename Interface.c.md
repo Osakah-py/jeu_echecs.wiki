@@ -1,4 +1,29 @@
 Dans le fichier interface on retrouve toutes les fonctions relatives à l'affichage.
+- [Préliminaires](#pr-liminaires)
+- [Variables globales](#variables-globales)
+    + [Tables pour la traduction unicodes](#tables-pour-la-traduction-unicodes)
+        * [La table lettre](#la-table-lettre)
+        * [La table unicode](#la-table-unicode)
+    + [La table pieces](#la-table-pieces)
+- [Fonctions](#fonctions)
+  * [Fonctions annexes de l'affichage de l'échiqiuer (interface_)](#fonctions-annexes-de-l-affichage-de-l--chiqiuer--interface--)
+    + [Rôle](#r-le)
+    + [Utilisation](#utilisation)
+  * [Fonction Indice](#fonction-indice)
+    + [Rôle](#r-le-1)
+    + [Utilisation](#utilisation-1)
+  * [Fonction affichage_ligne](#fonction-affichage-ligne)
+    + [Rôle](#r-le-2)
+    + [Utilisation](#utilisation-2)
+  * [Fonction affichage](#fonction-affichage)
+    + [Rôle](#r-le-3)
+    + [Utilisation](#utilisation-3)
+  * [Fonction détection](#fonction-d-tection)
+    + [Rôle](#r-le-4)
+    + [Utilisation](#utilisation-4)
+    + [Fonctionnement](#fonctionnement)
+
+<small><i>Table of contents generated with markdown-toc</i></small>
 
 # Préliminaires 
 vous noterez que dans le fichier header (interface.h) on définie trois directives préprocesseur : 
