@@ -78,7 +78,7 @@ Cette fonction est utilisée dans la fonction affichage.
 ## Fonction affichage
 ### Rôle
 Cette fonction permet l'affichage de l'échiquier à chaque tour, la dernière pièce déplacée apparait en jaune. En fonction de la couleur du joueur, la fonction s'affiche dans un sens ou dans l'autre (Notez que si l'utilisateur n'a pas shouaité la rotation d'échiquier affichage considerera toujours que c'est le tour des blancs).
-````c
+```c
 void affichage(char chessboard[][8], int highlight, int trait);
 ```
 Les 3 paramètres sont donc une table de table corespondant à l'échiquier, un int `highlight`corespondant aux coordonnées de la dernière pièce bougée ainsi qu'un int `trait` corespondant à la couleur du joueur qui va jouer.
