@@ -44,10 +44,11 @@ Lorsque vous lancez le programme celui-ci va d'abord vous demander votre préfé
  `Voulez vous que l'échiquier se retourne entre chaque coup ? (O/N) :`
 Si vous répondez `O`, quand ce sera le tour du joueur blanc de jouer, les pièces blanches s'afficheront en bas, quand ce sera au tour du joueur noir les pièces noires s'afficheront en bas. 
 Si vous répondez `N`, seul les pièces blanches seront en bas peu importe le tour.  
+_**NB :** Si vous ne rentrez rien le programme considerera que vous avez mis non._  
 Ensuite la partie commence !  
 A chaque tour le même déroulé :  
 vous entrez les coordonnes de la piece que vous shouaitez déplacer de la forme `_LETTRE_CHIFFRE_`(par exemple `E2`) puis le programme vous demande ou vous voulez déplacer cette pièce (si vous avez bien entré les coordonnées d'une de vos pièces), vous entrez alors des coordonnées de la meme forme pour indiquer ou la pièce doit aller. Si ce mouvement est réglementaire aux règles des échecs établies par la FIDE, le déplacement s'effectura sinon le programme signalera une erreur. La partie s'arrète quand il y a échec et mat. Pour en savoir + sur les règles officiels des echecs : http://www.echecs.asso.fr/livrearbitre/110.pdf
-_**NB :** Si vous ne rentrez rien le programme considerera que vous avez mis non._
+
 # Documentation du code 
 ## Préliminaires 🔰 
 Vous noterez que tout le long de notre programme l'intégrlité des affichage dans la console seront de type `wprintf`. Nous utilisons ce format car nous n'affichons pas des caractères classiques (de type `char`) mais des `wchar_t`. Ce format permet de coder les caractères sur 16 bits et ainsi afficher des caractères spéciaux tels que les pièces d'échecs &#9812;&#9818; On appelle les caractères par leur point de code. Par exemple pour affciher un cavalier &#9822; dans le terminal on tape : 
