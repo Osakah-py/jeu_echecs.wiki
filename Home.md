@@ -16,23 +16,29 @@ Ici vous trouverez toutes les information pour l'installation, l'utilisation et 
 # Installation 📦 
 Pour commencer, télécharger le fichier zip : lien soon...
 Décompressez le fichier zip à l'endroit que vous desirez.
-Ensuite suivez les instructions pour votre plateforme : 
+Ensuite suivez les instructions pour votre plateforme. Nous recommandons d'utiliser Linux en priorité si c'est possible.
 (pas de version officiel pour macOS)
 ### Linux 🐧
 Ouvrir le dossier ou vous avez décompréssé l'archive .zip. Une fois que vous y êtes tapez `make` pour compiler (NB : Il faut que vous ayez installé gcc sur votre machine). Une fois cela fait vous pouvez lancer une partie en tapant `.\chess`.
 ### Windows 🪟 
 Pour Windows il existe deux méthodes, une si vous avez Visual Studio code et une autre dans le cmd classique. (Méthode VisualStudio donne un affichage + agréable).
 #### Méthode classique
-Ouvrez une console (tapez cmd ou powershell dans votre barre de recherche d'applications (powershell en mode admin meilleur pour la suite)). Tapez la ligne de commande suivante pour que DOS reconnaisse les commandes ANSI (pour les couleurs) :   
+##### Préliminaire (non obligatoire mais fortement recommandé)
+Pour un meilleur affichage des pièces dans le terminal nous vous invitons à télécharger la police inclue dans notre .zip. Pour cela lancez Powershell **en mode admin !!!** comme ceci :  
+<img src="https://i.ibb.co/s6WZbhK/Capture-d-cran-43.png" height = 200 alt="powershell admin" border="0">  
+Tapez d'abord `Set-ExecutionPolicy RemoteSigned` si ce n'est pas fait afin d'autoriser votre PC à éxecuter des scripts Powershell. Ensuite allez dans le répertoire ou vous avez décompréssé le zip (à l'aide de cd), puis tapez la commande suivante : `.\fonts\download.ps1`. 
+Ensuite re-démarrez votre PC pour que le chagement soit prit en compte.
+
+##### Compilation & éxecution
+Ouvrez une console (tapez cmd ou powershell dans votre barre de recherche d'applications). Tapez la ligne de commande suivante pour que DOS reconnaisse les commandes ANSI (pour les couleurs) :   
 `REG ADD HKCU\CONSOLE /f /v VirtualTerminalLevel /t REG_DWORD /d 1`  
-Fermez le terminal puis relancez le pouyr que les changements soient prit en compte.  
+Fermez le terminal puis relancez le pour que les changements soient prit en compte.  
 Maintenant allez dans le dossier ou vous avez décompressé le .zip. Tapez `.\makewin`. Cela devrait compiler + éxécuter le nouveau fichié créé echecs.exe. vous risquez cependant de tomber sur quelque chose de similaire :  
 <img src="https://i.ibb.co/pdgXMS0/Capture.png" alt="bug dos" height = 250 border="0">  
 
-Cela est due à la police. Pour afficher les pièce faites clique droit sur le haut de la fenètre ("la partie blanche") puis propriétés. Allez alors dans l'onglet polices puis changé de police jusqu'à trouver une qui affiche les pièces. (normalement vous avez MS Ghotic, NSimSun qui fonctionnent). Vous pouvez également télécharger la police inclu dans notre .zip avec Powershell **en mode admin !!!** Mode admin :  
-<img src="https://i.ibb.co/s6WZbhK/Capture-d-cran-43.png" height = 200 alt="powershell admin" border="0">  
-Tapez d'abord `Set-ExecutionPolicy RemoteSigned` si ce n'est pas fait puis allez dans le répertoire ou vous avez décompréssé le zip puis tapez : `.\fonts\download.ps1`. 
-Ensuite re-démarrez votre PC pour que le chagement soit prit en compte.  
+Cela est due à la police. Pour remédier à cela, faites clique droit sur le haut de la fenètre ("la partie blanche") puis propriétés :  
+<img src="https://i.ibb.co/4SwS1YV/Capture-d-cran-44.png" alt="cmd propriétés" border="0">
+Allez alors dans l'onglet 'Polices' puis changez de police jusqu'à trouver une qui affiche les pièces. Si vous avez effectuez les préliminaires vous devriez tomber sur _**DejaVu Sans Mono**_, sélectionnez celle ci. Sinon  vous avez MS Ghotic et NSimSun qui affichent les pièces à peu prêt correctement..   
 
 #### Méthode VisualStudio
 Ouvrez un terminal à l'aide de Visual Studio Code.
