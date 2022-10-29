@@ -47,7 +47,9 @@ Si vous répondez `N`, seul les pièces blanches seront en bas peu importe le to
 _**NB :** Si vous ne rentrez rien le programme considerera que vous avez mis non._  
 Ensuite la partie commence !  
 A chaque tour le même déroulé :  
-vous entrez les coordonnes de la piece que vous shouaitez déplacer de la forme `_LETTRE_CHIFFRE_`(par exemple `E2`) puis le programme vous demande ou vous voulez déplacer cette pièce (si vous avez bien entré les coordonnées d'une de vos pièces), vous entrez alors des coordonnées de la meme forme pour indiquer ou la pièce doit aller. Si ce mouvement est réglementaire aux règles des échecs établies par la FIDE, le déplacement s'effectura sinon le programme signalera une erreur. La partie s'arrète quand il y a échec et mat. Pour en savoir + sur les règles officiels des echecs : http://www.echecs.asso.fr/livrearbitre/110.pdf
+vous entrez les coordonnes de la piece que vous shouaitez déplacer de la forme `_LETTRE_CHIFFRE_`(par exemple `E2`) puis le programme vous demande ou vous voulez déplacer cette pièce (si vous avez bien entré les coordonnées d'une de vos pièces), vous entrez alors des coordonnées de la meme forme pour indiquer ou la pièce doit aller. Si ce mouvement est réglementaire aux règles des échecs établies par la FIDE, le déplacement s'effectura sinon le programme signalera une erreur. La partie s'arrète quand il y a échec et mat. Cas particulier : pour effectuer un roque vous devez déplacer le roi de 2 case dans la direction du roque souhaité.  
+Gestion d'erreurs : si vous entrez des coordonnées qui ne corespondent pas au format spécifié le programme va vous demander de réecrire votre entrée. Dans le cas ou le mouvement est pas possible, le programme vous demande de lui redonner la pièce a déplacer. Si la pièce à déplacer n'est pas à vous même chose. 
+Pour en savoir + sur les règles officiels des echecs : http://www.echecs.asso.fr/livrearbitre/110.pdf
 
 # Documentation du code 
 ## Préliminaires 🔰 
