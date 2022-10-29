@@ -76,7 +76,9 @@ wprintf(L"%lc \n", cavalier);
 ```
 Pour les caractères unicode on utilise donc `%lc` plutôt que le`%c` des caractères classiques.
 ## Fichiers 📁 
-Vous trouverez une doc par fichier :
+Vous trouverez des informations complémentraires à la comprehension de notre code pour les fichiers suivants :
 1. [Interface](https://github.com/Osakah-py/jeu_echecs/wiki/Interface.c)
 2. [Movements](https://github.com/Osakah-py/jeu_echecs/wiki/Movements.c)
 2. [Main](https://github.com/Osakah-py/jeu_echecs/wiki/Main.c)
+
+Pour les autres fichiers lisez directement les commentaires.
