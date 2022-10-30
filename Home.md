@@ -4,8 +4,6 @@ Ici vous trouverez toutes les information pour l'installation, l'utilisation et 
 - [Installation 📦](#installation-)
     + [Linux 🐧](#linux-)
     + [Windows 🪟](#windows-)
-      - [Méthode classique](#méthode-classique)
-      - [Méthode VisualStudio](#méthode-visualstudio)
 - [Comment utiliser le programme ? 📘](#comment-utiliser-le-programme--)
 - [Documentation du code](#documentation-du-code)
   * [Préliminaires 🔰](#préliminaires-)
@@ -21,7 +19,7 @@ Ensuite suivez les instructions pour votre plateforme. Nous recommandons d'utili
 ### Linux 🐧
 Ouvrir le dossier ou vous avez décompréssé l'archive .zip. Une fois que vous y êtes tapez `make` pour compiler (NB : Il faut que vous ayez installé gcc sur votre machine). Une fois cela fait vous pouvez lancer une partie en tapant `.\chess`.
 ### Windows 🪟 
-Pour Windows il existe deux méthodes, une si vous avez Visual Studio code et une autre dans le cmd classique. (Méthode VisualStudio donne un affichage + agréable).
+Pour Windows il existe deux méthodes, si la méthode classique ne vous donne pas un affichage agréable et que vous posséder Visual Studio Code vous pouvez éxécuter directement le programme dans un Terminal Visual Studio (méthode de secours).
 #### Méthode classique
 ##### Préliminaire (non obligatoire mais fortement recommandé)
 Pour un meilleur affichage des pièces dans le terminal nous vous invitons à télécharger la police inclue dans notre .zip. Pour cela lancez Powershell **en mode admin !!!** comme ceci :  
@@ -40,7 +38,7 @@ Cela est due à la police. Pour remédier à cela, faites clique droit sur le ha
 <img src="https://i.ibb.co/4SwS1YV/Capture-d-cran-44.png" alt="cmd propriétés" border="0">
 Allez alors dans l'onglet 'Polices' puis changez de police jusqu'à trouver une qui affiche les pièces. Si vous avez effectuez les préliminaires vous devriez tomber sur _**DejaVu Sans Mono**_, sélectionnez celle ci. Sinon  vous avez MS Ghotic et NSimSun qui affichent les pièces à peu prêt correctement..   
 
-#### Méthode VisualStudio
+#### Méthode de "secours" avec VisualStudio
 Ouvrez un terminal à l'aide de Visual Studio Code.
 Une fois que c'est fait, ouvrez le dossier ou vous avez décompréssé l'archive .zip. Tapez `.\makewin`.
 Les fichiers vont se compiler dans un echecs.exe puis executer ce fichier. Pour lancer de nouveau une partie tapez `\echecs`
